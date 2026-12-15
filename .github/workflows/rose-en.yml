@@ -1,0 +1,28 @@
+name: Deploy Rose Lab English
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['cloudflare/rose-lab-en/**']
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Publish en.rose-lab.com
+        working-directory: cloudflare/rose-lab-en
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_API_TOKEN" || { echo "Missing CLOUDFLARE_API_TOKEN"; exit 1; }
+          account=$(curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" 'https://api.cloudflare.com/client/v4/zones?name=rose-lab.com' | jq -er '.result[] | select(.name=="rose-lab.com") | .account.id')
+          [[ "$account" =~ ^[0-9a-f]{32}$ ]]
+          export CLOUDFLARE_ACCOUNT_ID="$account"
+          npx --yes wrangler@4.54.0 deploy --config wrangler.jsonc
