@@ -726,10 +726,20 @@ Starfall可以提供標準發音、字母、自然發音、故事與遊戲，但
 <nav class="evergreen-jump" aria-label="tutorJr">
   <p>我們搭配每週1~2堂 tutorJr線上外師一對一課程</p>
   <div>
-  <a href="https://www.tutorabc.com/activity/TrialClass?fromWhere=rRNLwvDeRf&m=EsoHL6X&locale=zh_tw&utm_source=rose_lab&utm_medium=website&utm_campaign=tutorabc_trial&utm_content=article_top_button">預約20分鐘免費一對一試聽</a>
+  <a href="https://www.tutorabc.com/activity/TrialClass?fromWhere=rRNLwvDeRf&amp;m=EsoHL6X&amp;locale=zh_tw">預約20分鐘免費一對一試聽</a>
   <a href="/trial-guide/">先看試聽前準備</a>
   </div>
 </nav>
+
+<aside class="rose-trial-card" data-rose-cta="context-v1" style="border:1px solid #d6e2d9;border-radius:16px;padding:20px;margin:24px 0;background:#f5f8f4;color:#20513b">
+<p><strong>孩子會跟著 Starfall 唸，遇到真人外師也能開口嗎？</strong></p>
+<p>自然發音與真人對話是不同的練習。先讓孩子透過免費體驗課試著聽懂老師的提問、用動作或簡單英文回應，再決定是否需要搭配外師課。</p>
+<p><a href="https://www.tutorabc.com/activity/TrialClass?fromWhere=rRNLwvDeRf&amp;m=EsoHL6X&amp;locale=zh_tw" data-rose-action="trial" rel="sponsored nofollow noopener" target="_blank" style="display:block;padding:12px;background:#20513b;color:white;text-align:center;border-radius:10px">預約免費一對一外師體驗課</a></p>
+<p><a href="https://www.tutorabc.com/count.asp?code=Rg0t4v10JR&amp;s=78092" data-rose-action="line" rel="sponsored nofollow noopener" target="_blank" style="display:block;padding:10px;border:1px solid #20513b;border-radius:10px;text-align:center">加入 TutorABC 官方 LINE，詢問 Diana</a></p>
+<p>加入後，請留言找 Diana～</p>
+<p><a href="/english-play-plans/" data-rose-action="plan">免費下載30天家庭英文學習計畫</a></p>
+<small>體驗課由 TutorABC 官方安排。本文含推薦合作連結。</small>
+</aside>
 
 ## 每天只使用10分鐘有效嗎？
 
