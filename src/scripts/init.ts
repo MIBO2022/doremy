@@ -16,8 +16,11 @@ document.addEventListener("astro:page-load", () => {
 let roseObserver: IntersectionObserver | undefined;
 let roseDepthHandler: (() => void) | undefined;
 function roseTrack(name: string, params: Record<string, string | number>) {
-  const w = window as Window & { gtag?: (...args: unknown[]) => void };
-  w.gtag?.("event", name, { article_path: location.pathname, ...params });
+  // Astro scopes the inline gtag helper locally. Use its existing GA4 queue.
+  function enqueue(..._args: unknown[]) {
+    (window as Window & { dataLayer?: IArguments[] }).dataLayer?.push(arguments);
+  }
+  enqueue("event", name, { article_path: location.pathname, ...params });
 }
 document.addEventListener("click", (event) => {
   const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>("[data-rose-action]") : null;
@@ -26,7 +29,11 @@ document.addEventListener("click", (event) => {
   const name = action === "trial" ? "tutorjr_trial_click" : action === "line" ? "diana_line_click" : "learning_plan_click";
   roseTrack(name, { cta_position: "article_context", copy_version: "context-v1" });
 });
-document.addEventListener("astro:page-load", () => {
+let trackedBody: HTMLElement | null = null;
+function initRoseTracking() {
+  const body = document.getElementById("article-body");
+  if (body && body === trackedBody) return;
+  trackedBody = body;
   roseObserver?.disconnect();
   if (roseDepthHandler) window.removeEventListener("scroll", roseDepthHandler);
   const cards = document.querySelectorAll("[data-rose-cta]");
@@ -40,7 +47,6 @@ document.addEventListener("astro:page-load", () => {
     }
   }, { threshold: 0.5 });
   document.querySelectorAll('[data-rose-action="trial"], [data-rose-action="line"]').forEach(link => roseObserver?.observe(link));
-  const body = document.getElementById("article-body");
   const seen = new Set<number>();
   roseDepthHandler = () => {
     if (!body) return;
@@ -55,4 +61,12 @@ document.addEventListener("astro:page-load", () => {
   };
   window.addEventListener("scroll", roseDepthHandler, { passive: true });
   roseDepthHandler();
-});
+}
+
+// Static Astro pages do not dispatch astro:page-load on first render.
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initRoseTracking, { once: true });
+} else {
+  initRoseTracking();
+}
+document.addEventListener("astro:page-load", initRoseTracking);
