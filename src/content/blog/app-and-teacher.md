@@ -16,15 +16,16 @@ cover: "/images/blog/app-and-teacher-cover.webp"
 coverAlt: "Starfall、Khan Academy Kids 和線上外師課怎麼搭配？我們家的幼兒英文安排"
 ---
 
-## 先看結論
+## 只有 10 分鐘，三種都要用嗎？
 
-Starfall、Khan Academy Kids 和線上外師課，在我們家不是互相取代的三種選擇，而是負責不同任務的工具。
+不用。**我先看女兒今天想點什麼。** 想自己選字母，就開 Starfall。想換個故事聽，可以挑 Khan Academy Kids。兩個 App 共用每天 10 分鐘的 iPad 時間。
 
-- **Starfall**：用來熟悉字母、自然發音、基礎單字與簡短故事。
-- **Khan Academy Kids**：用故事、歌曲和活動增加內容變化，讓孩子接觸更完整的英語情境。
-- **線上外師課**：讓孩子面對真人提問，練習聽、等待、理解與回應。
+我後來想知道的是，女兒在螢幕前跟著念得很開心，換成一個人等她回答，她還願意試嗎？這才是我另外安排外師課的原因。
 
-免費 App 可以提供大量英文輸入，但不會真的停下來等孩子回答；真人課程可以增加互動，卻不能取代每天輕鬆、低壓力的接觸。對我們家來說，重點不是把每天排得很滿，而是讓三種工具各自做最適合的事。
+<div class="success-panel">
+  <strong>想先看哪一段？</strong>
+  <p><a style="display:block;padding:10px 0" href="#rose-first">先看點讀怎麼玩 ↓</a><a style="display:block;padding:10px 0" href="#rose-second">看一天怎麼排 ↓</a></p>
+</div>
 
 ## 為什麼我們沒有只選一種工具？
 
@@ -35,6 +36,8 @@ Starfall 和 Khan Academy Kids 的共同優點，是孩子可以重複聽、重�
 但使用一段時間後，我也發現一個限制：孩子可以在 App 裡完成點選、配對與跟讀，真正遇到真人提問時，仍可能不知道怎麼回應。
 
 因此，我們後來加入線上外師課，不是要取代 App，而是補上「真人互動」這一塊。
+
+<div id="rose-first" style="scroll-margin-top:110px"></div>
 
 ## Starfall 在我們家負責什麼？
 
@@ -82,6 +85,8 @@ App 可以讓孩子大量接觸英文，但真人互動有一些無法完全取�
 
 延伸閱讀：[幼兒適合線上外師課嗎？陪女兒上完10堂後的真實心得](/blog/tutorjr-10-lessons-parent-review/)。
 
+<div id="rose-second" style="scroll-margin-top:110px"></div>
+
 ## 我們怎麼安排，才不會讓孩子太累？
 
 我們沒有把三種工具都變成每天必做的功課。
@@ -89,12 +94,19 @@ App 可以讓孩子大量接觸英文，但真人互動有一些無法完全取�
 比較實際的原則是：
 
 1. **平日用 App 維持低壓力接觸。**
-2. **孩子有興趣時多停留，沒興趣時不勉強完成。**
+2. **孩子喜歡的內容可以重播，10 分鐘到了就收起 iPad。**
 3. **線上外師課負責真人互動，不額外要求同一天再做大量練習。**
 4. **課後只複習孩子真的卡住或有興趣的內容。**
 5. **觀察一段時間，而不是用一兩次表現下結論。**
 
 對幼兒來說，安排得越滿不一定越有效。若孩子每天都把英文和被催促、被糾正連在一起，長期反而更難維持。
+
+<aside class="success-panel">
+  <p><strong>孩子會跟讀，換成老師提問呢？</strong></p>
+  <p>試聽時可以請老師出示兩張圖，讓孩子自己選。留意老師看到孩子伸手指之後，怎麼把對話接下去。</p>
+  <p><a class="plan-button" href="https://en.rose-lab.com/#class">看 20 分鐘免費試聽與預約方式</a></p>
+<small>內含 TutorABC 合作推薦連結。透過指定連結完成免費試聽預約，即可向 Rose 媽媽申請 Starfall 完整版一年使用權。</small>
+</aside>
 
 ## 家長英文不好，也能陪嗎？
 
