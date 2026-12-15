@@ -1,0 +1,12 @@
+{
+  "name": "rose-lab-en",
+  "main": "worker.js",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "en.rose-lab.com",
+      "custom_domain": true
+    }
+  ]
+}
