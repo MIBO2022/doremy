@@ -309,6 +309,16 @@ document.addEventListener("DOMContentLoaded", () => {
 - [4歲零基礎學英文怎麼開始？我們比較全美幼、雙語幼、補習班、真人外師後的選擇](/blog/how-to-choose-english-for-preschoolers/)
 - [幼兒英文啟蒙怎麼開始？3～6歲家庭實作路線圖](/blog/preschool-english-beginner-guide/)
 
+<aside class="rose-trial-card" data-rose-cta="context-v1" style="border:1px solid #d6e2d9;border-radius:16px;padding:20px;margin:24px 0;background:#f5f8f4;color:#20513b">
+<p><strong>不讀全美語幼兒園，孩子的英文怎麼學？</strong></p>
+<p>先把幼兒園和英文學習分開規劃。每天陪孩子聽英文、共讀或玩自然發音，再透過真人外師互動觀察孩子是否願意回應。先體驗，再決定教育預算怎麼分配。</p>
+<p><a href="https://www.tutorabc.com/activity/TrialClass?fromWhere=rRNLwvDeRf&amp;m=EsoHL6X&amp;locale=zh_tw" data-rose-action="trial" rel="sponsored nofollow noopener" target="_blank" style="display:block;padding:12px;background:#20513b;color:white;text-align:center;border-radius:10px">預約免費一對一外師體驗課</a></p>
+<p><a href="https://www.tutorabc.com/count.asp?code=Rg0t4v10JR&amp;s=78092" data-rose-action="line" rel="sponsored nofollow noopener" target="_blank" style="display:block;padding:10px;border:1px solid #20513b;border-radius:10px;text-align:center">加入 TutorABC 官方 LINE，詢問 Diana</a></p>
+<p>加入後，請留言找 Diana～</p>
+<p><a href="/english-play-plans/" data-rose-action="plan">免費下載30天家庭英文學習計畫</a></p>
+<small>體驗課由 TutorABC 官方安排。本文含推薦合作連結。</small>
+</aside>
+
 ## 115學年度公立、非營利、準公共費用
 
 | 類型 | 第1胎 | 第2胎 | 第3胎以上 |

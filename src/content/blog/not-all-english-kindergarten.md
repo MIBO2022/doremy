@@ -317,6 +317,16 @@ coverAlt: "全美語幼兒園值得嗎？算完一年費用後，我們重排每
 
 已經付錢，不代表一定要走到底。
 
+<aside class="rose-trial-card" data-rose-cta="context-v1" style="border:1px solid #d6e2d9;border-radius:16px;padding:20px;margin:24px 0;background:#f5f8f4;color:#20513b">
+<p><strong>先體驗，再決定英文學費怎麼花</strong></p>
+<p>陪孩子上一次外師課，觀察孩子是否願意聽、老師是否能引導孩子理解，以及下課後孩子是否還想再上課。不必急著購買長期課程。</p>
+<p><a href="https://www.tutorabc.com/activity/TrialClass?fromWhere=rRNLwvDeRf&amp;m=EsoHL6X&amp;locale=zh_tw" data-rose-action="trial" rel="sponsored nofollow noopener" target="_blank" style="display:block;padding:12px;background:#20513b;color:white;text-align:center;border-radius:10px">預約免費一對一外師體驗課</a></p>
+<p><a href="https://www.tutorabc.com/count.asp?code=Rg0t4v10JR&amp;s=78092" data-rose-action="line" rel="sponsored nofollow noopener" target="_blank" style="display:block;padding:10px;border:1px solid #20513b;border-radius:10px;text-align:center">加入 TutorABC 官方 LINE，詢問 Diana</a></p>
+<p>加入後，請留言找 Diana～</p>
+<p><a href="/english-play-plans/" data-rose-action="plan">免費下載30天家庭英文學習計畫</a></p>
+<small>體驗課由 TutorABC 官方安排。本文含推薦合作連結。</small>
+</aside>
+
 ## 哪些家庭可能更適合全美語或雙語幼兒園？
 
 以下情況值得認真考慮：
