@@ -67,7 +67,7 @@ const tallyEmbedUrl = tallyFormId && /^[A-Za-z0-9]+$/.test(tallyFormId)
       {tallyEmbedUrl ? (
         <>
           <div id="rose-form">
-          <p>填寫 Email 送出後，就能免費下載 8 頁 PDF。</p>
+          <p>填寫 Email 即可下載 16 頁 PDF，內含 Starfall 圖解、30 個親子遊戲、打卡表和試聽觀察筆記。</p>
           <iframe
             class="tally-form"
             src={tallyEmbedUrl}
@@ -81,14 +81,18 @@ const tallyEmbedUrl = tallyFormId && /^[A-Za-z0-9]+$/.test(tallyFormId)
           <details id="rose-book">
             <summary style="cursor:pointer;text-decoration:underline;padding:14px 0">已填過表單？在這裡重新下載</summary>
             <h3>領取成功！今晚就從第 1 天開始</h3>
-            <a style="display:inline-block;background:#165548;color:white;border-radius:12px;padding:14px 22px" download="Rose-Lab-30-Days.pdf" href="/downloads/rose-lab-30-days.pdf">立即下載學習計畫 PDF</a>
-            <p class="note">手機沒有反應？<a href="/downloads/rose-lab-30-days.pdf" target="_blank" rel="noopener">開啟 PDF</a>，再選「分享」→「儲存到檔案」。</p>
+            <a style="display:inline-block;background:#165548;color:white;border-radius:12px;padding:14px 22px" download="Rose-Lab-30-Days.pdf" href="/downloads/rose-lab-30-days.pdf?v=2">下載 16 頁陪讀手冊 PDF</a>
+            <p class="note">手機沒有反應？<a href="/downloads/rose-lab-30-days.pdf?v=2" target="_blank" rel="noopener">開啟 PDF</a>，再選「分享」→「儲存到檔案」。</p>
           </details>
           <script is:inline>
             (() => {
               const box = document.getElementById('rose-form');
               const book = document.getElementById('rose-book');
               const frame = box.querySelector('iframe');
+              book.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+                function track(){ window.dataLayer?.push(arguments); }
+                track('event',link.hasAttribute('download') ? 'rose_pdf_download_click' : 'rose_pdf_preview_click',{book_version:'play30_v2'});
+              }));
               function showBook() {
                 box.hidden = true;
                 book.open = true;

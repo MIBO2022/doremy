@@ -40,10 +40,10 @@
 <h2>換你點，換我念</h2><p>今晚留 10 分鐘。爸媽不用先練發音，跟孩子一起聽就好。</p>
 <a href="https://rose-lab.com/blog/starfall-60-days-review-evergreen/">看我們家怎麼用 Starfall ↗</a></div>
 <ol><li>打開 Starfall ABCs，讓孩子自己挑一個字母，點一下聽聲音。</li><li>第一輪你先跟著念，再換孩子點。孩子如果只想聽，就一起再聽一次。</li><li>問他「還想點哪個？」願意再玩一輪，今天就可以收工了。</li></ol></section>
-<section class="questions"><span class="tag">免費 PDF　／　每天 10～15 分鐘</span><h2>明天玩什麼？我把 30 天排好了。</h2>
+<section class="questions"><span class="tag">免費 16 頁 PDF　／　每天 10～15 分鐘</span><h2>明天玩什麼？我把 30 天排好了。</h2>
 <p>第 1～5 天，玩字母。<br>第 6～20 天，點單字、聽句子、玩拼讀遊戲。<br>第 21～30 天，從孩子喜歡的主題開始讀。</p>
 <a class="btn" data-pos="pdf" href="https://rose-lab.com/english-play-plans/#get-plan">免費領取 30 天陪讀表</a>
-<small>只需填 Email，稱呼選填。送出後即可下載，不用先預約。計畫後段使用 Starfall 完整版，部分內容需付費。</small></section>
+<small>只需填 Email，稱呼選填。送出後即可下載，不用先預約。附操作圖、家庭觀察表和可列印的打卡表。部分 Starfall 內容需付費，也能用家裡的繪本代替。</small></section>
 <section class="end" id="class"><span class="tag">從跟著念，到想跟老師聊天</span><h2>「I have five dogs in one house.」</h2>
 <p>第 35 堂課，老師問家裡有沒有寵物。女兒想了好久，我以為她答不出來。下課才知道，她還想解釋哪兩間房子沒有狗，哪一間有五隻！</p>
 <p>回頭想想，第一次試聽時，她前 10 分鐘幾乎沒開口。你也可以先看看，孩子安靜時，老師會怎麼陪他接話。</p><p><b>Rose 媽媽的陪讀禮｜Starfall 完整版一年使用權</b><br>透過下方推薦連結完成免費試聽預約，就能申請領取，不必等到上完課。</p><a class="btn" data-pos="hero" target="_blank" rel="sponsored nofollow noopener" href="https://www.tutorabc.com/activity/TrialClass?fromWhere=rRNLwvDeRf&amp;m=EsoHL6X&amp;locale=zh_tw">預約 20 分鐘免費一對一試聽</a>
@@ -67,7 +67,9 @@
 window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments)}
 gtag('js',new Date());gtag('config','G-KC31VTH6WC');
-function track(name,pos){gtag('event',name,{cta_position:'en_'+pos,copy_version:'en-v2',article_path:location.pathname})}
+const pdfSource = new URLSearchParams(location.search);
+const pdfEntry = pdfSource.get('utm_source') === 'handbook' && ['last','tools','day20','print','claim'].includes(pdfSource.get('utm_content')) ? pdfSource.get('utm_content') : '';
+function track(name,pos){gtag('event',name,{cta_position:'en_'+pos,copy_version:'en-v3',...(pdfEntry ? {handbook_entry:pdfEntry} : {}),article_path:location.pathname})}
 const events={pdf:"learning_plan_click",gift:"rose_gift_line_click",play:"rose_game_click",offer:"rose_offer_click",hero:'tutorjr_trial_click',bottom:'tutorjr_trial_click',line:'diana_line_click',plan:'learning_plan_click'};
 document.querySelectorAll('[data-pos]').forEach(a=>a.addEventListener('click',()=>track(events[a.dataset.pos]||'rose_resource_click',a.dataset.pos)));
 document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)track('rose_question_open',d.querySelector('a').dataset.pos)}));
