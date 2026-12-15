@@ -20,7 +20,7 @@ function roseTrack(name: string, params: Record<string, string | number>) {
   w.gtag?.("event", name, { article_path: location.pathname, ...params });
 }
 document.addEventListener("click", (event) => {
-  const link = (event.target as Element | null)?.closest<HTMLAnchorElement>("[data-rose-action]");
+  const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>("[data-rose-action]") : null;
   if (!link) return;
   const action = link.dataset.roseAction;
   const name = action === "trial" ? "tutorjr_trial_click" : action === "line" ? "diana_line_click" : "learning_plan_click";
@@ -33,13 +33,13 @@ document.addEventListener("astro:page-load", () => {
   if (!cards.length) return;
   roseObserver = new IntersectionObserver((entries) => {
     for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      roseTrack("tutorjr_trial_view", { cta_position: "article_context", copy_version: "context-v1" });
-      roseTrack("diana_line_view", { cta_position: "article_context", copy_version: "context-v1" });
+      if (!entry.isIntersecting || entry.intersectionRatio < 0.5) continue;
+      const action = (entry.target as HTMLElement).dataset.roseAction;
+      roseTrack(action === "trial" ? "tutorjr_trial_view" : "diana_line_view", { cta_position: "article_context", copy_version: "context-v1" });
       roseObserver?.unobserve(entry.target);
     }
   }, { threshold: 0.5 });
-  cards.forEach(card => roseObserver?.observe(card));
+  document.querySelectorAll('[data-rose-action="trial"], [data-rose-action="line"]').forEach(link => roseObserver?.observe(link));
   const body = document.getElementById("article-body");
   const seen = new Set<number>();
   roseDepthHandler = () => {
