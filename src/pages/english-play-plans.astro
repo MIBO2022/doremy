@@ -66,7 +66,8 @@ const tallyEmbedUrl = tallyFormId && /^[A-Za-z0-9]+$/.test(tallyFormId)
       <p>給 4～6 歲、剛開始學英文的孩子。翻開就知道第一天怎麼開始，省下找教材、排進度的時間，先在家陪孩子練聽、練開口，學費可以晚一點再決定。</p>
       {tallyEmbedUrl ? (
         <>
-          <p>送出表單後，即可在成功頁免費下載 PDF。</p>
+          <div id="rose-form">
+          <p>填寫 Email 送出後，就能免費下載 8 頁 PDF。</p>
           <iframe
             class="tally-form"
             src={tallyEmbedUrl}
@@ -75,7 +76,41 @@ const tallyEmbedUrl = tallyFormId && /^[A-Za-z0-9]+$/.test(tallyFormId)
             height="280"
           ></iframe>
           <script is:inline async src="https://tally.so/widgets/embed.js"></script>
-          <p class="note"><a href={`https://tally.so/r/${tallyFormId}`}>表單沒顯示？開啟領取表單</a></p>
+          <p class="note"><a href={`https://tally.so/r/${tallyFormId}`}>表單沒顯示？開啟領取表單</a>（完成後請回到本頁）</p>
+          </div>
+          <details id="rose-book">
+            <summary style="cursor:pointer;text-decoration:underline;padding:14px 0">已填過表單？在這裡重新下載</summary>
+            <h3>領取成功！今晚就從第 1 天開始</h3>
+            <a style="display:inline-block;background:#165548;color:white;border-radius:12px;padding:14px 22px" download="Rose-Lab-30-Days.pdf" href="/downloads/rose-lab-30-days.pdf">立即下載學習計畫 PDF</a>
+            <p class="note">手機沒有反應？<a href="/downloads/rose-lab-30-days.pdf" target="_blank" rel="noopener">開啟 PDF</a>，再選「分享」→「儲存到檔案」。</p>
+          </details>
+          <script is:inline>
+            (() => {
+              const box = document.getElementById('rose-form');
+              const book = document.getElementById('rose-book');
+              const frame = box.querySelector('iframe');
+              function showBook() {
+                box.hidden = true;
+                book.open = true;
+                book.querySelector('summary').hidden = true;
+              }
+              try { if (localStorage.getItem('rose-plan-7XLaza') === 'done') showBook(); } catch {}
+              function receive(e) {
+                if (e.origin !== 'https://tally.so' || e.source !== frame.contentWindow) return;
+                let msg = e.data;
+                if (typeof msg === 'string') {
+                  try { msg = JSON.parse(msg); } catch { return; }
+                }
+                if (msg?.event !== 'Tally.FormSubmitted' || msg.payload?.formId !== '7XLaza') return;
+                try { localStorage.setItem('rose-plan-7XLaza','done'); } catch {}
+                showBook();
+                book.querySelector('a').focus();
+                book.scrollIntoView({block:'center'});
+              }
+              window.addEventListener('message', receive);
+              document.addEventListener('astro:before-swap', () => window.removeEventListener('message', receive), {once:true});
+            })();
+          </script>
         </>
       ) : (
         <p class="note">學習計畫領取即將開放。</p>
@@ -102,3 +137,4 @@ const tallyEmbedUrl = tallyFormId && /^[A-Za-z0-9]+$/.test(tallyFormId)
   .button:focus-visible { outline: 3px solid #4169a0; outline-offset: 3px; }
   .note { font-size: .9rem; margin: 0; }
 </style>
+
