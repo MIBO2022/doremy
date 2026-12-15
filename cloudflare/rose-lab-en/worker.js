@@ -11,7 +11,9 @@ export default {
     const html = (await source.text()).replace('rel="canonical" href="https://rose-lab.com/en/"','rel="canonical" href="https://en.rose-lab.com/"');
     return new Response(request.method === "HEAD" ? null : html, {headers:{
       "Content-Type":"text/html; charset=utf-8","Cache-Control":"public, max-age=60",
-      "Referrer-Policy":"strict-origin-when-cross-origin","X-Content-Type-Options":"nosniff"
+      "Referrer-Policy":"strict-origin-when-cross-origin","X-Content-Type-Options":"nosniff",
+      "Content-Language":"zh-Hant-TW"
     }});
   }
 };
+
