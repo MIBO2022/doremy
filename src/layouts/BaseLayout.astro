@@ -182,6 +182,18 @@ const structuredData = {
 
     <title>{fullTitle}</title>
     <JsonLd data={structuredData} />
+  <style is:global>
+.home .learning-roadmap { overflow: clip; }
+.article-shell nav.breadcrumbs.breadcrumbs-bar {
+  margin-inline: calc(50% - 50vw);
+  padding-inline: calc(50vw - 50%);
+  width: auto;
+  box-sizing: border-box;
+}
+@media (max-width: 600px) {
+  .article-body .img-gallery { margin-inline: 0; padding-inline: 0; }
+}
+</style>
   </head>
   <body class:list={['site-body', bodyClass]}>
     <a class="skip-link" href="#main-content">跳到主要內容</a>
