@@ -90,6 +90,7 @@ const articleJsonLd = {
                 {tags.map(tag => <a class="meta-chip" href={tagPath(tag)}>{tag}</a>)}
               </div>
               <div class="meta-dates">
+                <span>作者 <a href="/about/">{frontmatter.author ?? SITE.author}</a></span>
                 <span>◷ 發布：<time datetime={frontmatter.pubDate.toISOString()}>{formatDate(frontmatter.pubDate)}</time></span>
                 {frontmatter.updatedDate && <span>更新：<time datetime={frontmatter.updatedDate.toISOString()}>{formatDate(frontmatter.updatedDate)}</time></span>}
                 <span>閱讀：約 {readingMinutes} 分鐘</span>

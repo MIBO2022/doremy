@@ -12,6 +12,6 @@ const featuredPosts = posts.filter((post) => post.data.featured);
 const roundup = (featuredPosts.length >= 5 ? featuredPosts : posts).slice(0, 5);
 const popularPosts = sortPopularPosts(posts);
 ---
-<BaseLayout title="Rose Lab 自學研究所|孩子英文學習、線上外師課與免費資源" description="Rose Lab 由一位無後援雙寶媽建立，分享親子閱讀、幼兒英文、線上外師課、家庭自學與戶外探索的真實經驗，陪台灣家長在有限時間與預算中，找到適合自己家庭的育兒方式。">
+<BaseLayout title="Rose Lab 自學研究所｜幼兒英文啟蒙、親子共讀與線上外師實測" description="雙寶媽分享陪 4 歲女兒從零開始學英文的過程。從每天 10 分鐘的 iPad 點讀、Starfall 60 天紀錄，到第一次線上外師試聽，陪台灣爸媽挑適合孩子的學習方式。">
   <main class="home wrap"><LearningRoadmap /><CategoryGrid categories={HOME_CATEGORIES} /><RoundupSection posts={roundup} /><TabbedArticles latest={posts.map(serializePost)} popular={popularPosts.map(serializePost)} /></main>
 </BaseLayout>

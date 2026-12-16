@@ -682,6 +682,8 @@ Starfall官方家庭方案明確限定單一家庭使用，不適用於學校、
 
 ## Starfall可以取代英文繪本嗎？
 
+如果妳還在想要先買繪本，還是先讓孩子玩 App，可以先看[3～6 歲幼兒英文啟蒙的分齡玩法](/blog/preschool-english-beginner-guide/#by-age)，挑一樣家裡現成的試試看。
+
 不能完全取代。
 
 Starfall的優勢是：
